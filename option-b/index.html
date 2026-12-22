@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>We Fence It | Fences in DFW</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}img{display:block;width:100%;object-fit:cover}h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}a{color:inherit}input,textarea,button{font:inherit;color:inherit;width:100%}button{cursor:pointer;border:0}form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;min-width:0}.wide{grid-column:1/-1}.err:empty{display:none}#ok:focus{outline:0}.sample{font-size:13px;padding:8px 16px;text-align:center}:focus-visible{outline:3px solid #2b7de0;outline-offset:2px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+body{font:400 17px/1.5 "Libre Franklin",sans-serif;color:#141414;background:#fff}
+.sample{background:#141414;color:#fff}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:#ffd021}.top .w{padding-top:26px;padding-bottom:30px}
+.name{font-weight:800;font-size:46px;line-height:1;letter-spacing:-.045em}
+.line{font-weight:600;font-size:18px;margin-top:10px}
+.num{display:block;font-weight:800;font-size:clamp(43px,12.3vw,132px);line-height:1;letter-spacing:-.055em;text-decoration:none;margin-top:44px;white-space:nowrap}
+.sub{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:14px;font-weight:600}
+.pics{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:170px 170px;gap:6px;background:#141414;padding:6px 0}.pics img{height:100%}.pics img:first-child{grid-row:1/3}
+h2{font-weight:800;font-size:32px;letter-spacing:-.035em;line-height:1.1}
+.two{display:grid;gap:44px;padding-top:52px;padding-bottom:60px}
+.list{margin-top:18px;border-top:4px solid #141414}.list li{padding:13px 0;border-bottom:1px solid #141414;font-size:20px;font-weight:600}
+.list span{display:block;font-weight:400;font-size:16px;color:#444}
+form,.after{margin-top:18px}label{font-weight:600;font-size:15px}input,textarea{margin-top:5px;padding:12px;border:2px solid #141414;border-radius:0;background:#fff;font-weight:400}
+button{background:#141414;color:#ffd021;font-weight:800;font-size:20px;padding:16px}.err{color:#b31200;font-weight:600}.small{font-size:15px}
+footer{background:#ffd021;font-weight:600;padding:24px 0}
+@media(min-width:820px){.name{font-size:64px}.top .w{padding-top:40px;padding-bottom:44px}.hd{display:flex;justify-content:space-between;align-items:end}.line{text-align:right;margin:0}.pics{grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:420px}.pics img:first-child{grid-row:auto}.two{grid-template-columns:1fr 1fr;gap:80px;padding-top:72px;padding-bottom:84px}h2{font-size:40px}}</style></head><body><p class="sample">Preview for We Fence It. Photos are samples until we add yours.</p>
+<header class="top"><div class="w"><div class="hd"><p class="name">We Fence It</p><p class="line">Fences, gates and repairs. All of DFW.</p></div>
+<h1 style="font:inherit"><a class="num" href="tel:+19723883614" aria-label="We Fence It, call (972) 388-3614">972-388-3614</a></h1>
+<p class="sub"><span>Call or text for an estimate</span><span>4.8 stars on Google</span></p></div></header>
+<main><div class="pics"><img src="gate.jpg" alt="Wide wooden driveway gate"><img src="cedar.jpg" alt="Stained cedar fence"><img src="iron.jpg" alt="Black iron fence around a lawn"></div>
+<div class="w two"><div><h2>What we do</h2><ul class="list"><li>Wood privacy fences<span>Cedar or pine</span></li><li>Iron fences</li><li>Gates<span>New ones, or fixing the one you have</span></li><li>Repairs<span>Posts, boards, storm damage</span></li><li>Tear-out and haul-off</li></ul></div>
+<div><h2>Send us pictures</h2><p style="margin-top:10px">We'll look at them and text you back.</p><form id="f" novalidate>
+<label>Name<input id="n" autocomplete="name"></label>
+<label>Phone<input id="p" type="tel" autocomplete="tel"></label>
+<label class="wide">What do you need done?<textarea id="m" rows="3"></textarea></label>
+<label class="wide file">Pictures, if you have any<input id="ph" type="file" accept="image/*" multiple></label>
+<p class="wide err" id="e" role="alert"></p>
+<button class="wide" type="submit">Send it</button></form>
+<div id="ok" hidden tabindex="-1"><p><b>Got it. We'll text you back.</b></p><p class="small">(This is a preview, so nothing was actually sent.)</p></div></div></div></main>
+<footer><div class="w">We Fence It, (972) 388-3614</div></footer><script>(function(){var f=document.getElementById("f"),g=function(i){return document.getElementById(i)};f.addEventListener("submit",function(ev){ev.preventDefault();if(!g("n").value.trim()||g("p").value.replace(/[^0-9]/g,"").length<10){g("e").textContent="We need your name and a phone number to text you back.";(g("n").value.trim()?g("p"):g("n")).focus();return;}f.hidden=true;g("ok").hidden=false;g("ok").focus();});})();</script></body></html>
